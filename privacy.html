@@ -59,6 +59,7 @@
     vertical-align: top;
   }
   th { color: var(--muted); font-weight: 600; }
+  .note { color: var(--muted); font-size: 0.92rem; }
   .contact {
     margin-top: 2.5em;
     padding: 18px 20px;
@@ -71,73 +72,128 @@
 <body>
 <div class="wrap">
   <h1>Chính sách quyền riêng tư của ứng dụng “Đọc Hoa”</h1>
-  <p class="updated">Có hiệu lực từ ngày 3 tháng 11 năm 2026</p>
+  <p class="updated">Cập nhật ngày 8 tháng 12 năm 2026 (phiên bản trước: 3 tháng 11 năm 2026)</p>
 
   <p>“Đọc Hoa” là ứng dụng đọc các bài ngắn bằng tiếng Trung, có bản dịch
-  tiếng Việt và phát âm, dành cho người học tiếng Trung. Trang này giải thích
-  ứng dụng thu thập dữ liệu gì, để làm gì và bạn có thể xóa chúng như thế nào.</p>
+  tiếng Việt và phát âm, dành cho người học tiếng Trung. Chính sách này được
+  soạn theo Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15 và Nghị định
+  356/2025/NĐ-CP của Việt Nam. Trang này cho biết ai xử lý dữ liệu của bạn,
+  dữ liệu nào, để làm gì, lưu ở đâu, trong bao lâu và bạn có những quyền gì.</p>
 
-  <h2>Dữ liệu được thu thập</h2>
+  <h2>1. Bên kiểm soát và xử lý dữ liệu</h2>
+  <p>Bên kiểm soát và xử lý dữ liệu cá nhân là nhà phát triển ứng dụng,
+  <strong>bà Oleksandra Sokolova</strong> (cá nhân, cư trú tại Malaysia).
+  Liên hệ về mọi vấn đề dữ liệu cá nhân:
+  <a href="mailto:mandarinreads.support@gmail.com">mandarinreads.support@gmail.com</a>.</p>
+
+  <h2>2. Dữ liệu nào, để làm gì</h2>
+  <p>Bạn có thể đọc các bài miễn phí mà <strong>không cần tài khoản</strong>.
+  Tài khoản chỉ cần khi bạn muốn dùng gói Premium trên nhiều thiết bị.</p>
   <table>
-    <tr><th>Dữ liệu</th><th>Mục đích</th><th>Bên xử lý</th></tr>
+    <tr><th>Dữ liệu</th><th>Mục đích</th><th>Ai xử lý thay chúng tôi</th></tr>
     <tr>
-      <td>Địa chỉ email và mật khẩu (đã mã hóa)</td>
-      <td>Đăng nhập tài khoản để gói đăng ký dùng được trên mọi thiết bị của bạn</td>
-      <td>Firebase Authentication (Google)</td>
+      <td>Địa chỉ email và mật khẩu (chỉ lưu dạng đã mã hóa, không ai đọc được)</td>
+      <td>Tạo và đăng nhập tài khoản, đặt lại mật khẩu</td>
+      <td>Google Firebase Authentication</td>
     </tr>
     <tr>
-      <td>Mã giao dịch mua và trạng thái gói đăng ký</td>
-      <td>Kiểm tra gói đăng ký đang hoạt động, khôi phục giao dịch mua</td>
-      <td>RevenueCat và Google Play Billing</td>
+      <td>Mã tài khoản ngẫu nhiên, mã giao dịch mua, trạng thái và lịch sử gói đăng ký, quốc gia của cửa hàng</td>
+      <td>Kiểm tra gói đăng ký đang hoạt động, khôi phục giao dịch mua, dùng gói trên mọi thiết bị</td>
+      <td>RevenueCat; Google Play hoặc Apple App Store</td>
     </tr>
     <tr>
-      <td>Thông tin thanh toán (số thẻ, v.v.)</td>
-      <td>—</td>
-      <td>Ứng dụng không nhìn thấy và không lưu trữ — việc thanh toán diễn ra hoàn toàn qua Google Play</td>
+      <td>Mã tài khoản ngẫu nhiên gửi kèm khi tải bài và âm thanh Premium</td>
+      <td>Chỉ cho người có gói Premium tải bài Premium</td>
+      <td>Cloudflare (máy chủ phát nội dung)</td>
+    </tr>
+    <tr>
+      <td>Bản ghi sự đồng ý (thời điểm, phiên bản chính sách, loại thiết bị)</td>
+      <td>Chứng minh bạn đã đồng ý, theo yêu cầu của pháp luật</td>
+      <td>RevenueCat; trên điện thoại của bạn</td>
     </tr>
   </table>
+  <p>Thông tin thanh toán (số thẻ, v.v.) do Google Play hoặc Apple xử lý theo
+  chính sách của họ; ứng dụng không nhìn thấy và không lưu trữ.</p>
+  <p>Tiến độ đọc, các từ đã lưu, chuỗi ngày học và cài đặt chỉ được lưu
+  <strong>trên điện thoại của bạn</strong> và không được gửi đi đâu.</p>
+  <p>Ứng dụng <strong>không</strong> có quảng cáo, không dùng công cụ phân tích hay
+  theo dõi, không bán hay chia sẻ dữ liệu của bạn với ai để kiếm tiền, và không
+  dùng dữ liệu của bạn để tự động ra quyết định hay lập hồ sơ về bạn.</p>
+  <p class="note">Theo Nghị định 356/2025/NĐ-CP, thông tin đăng nhập tài khoản số
+  (email và mật khẩu) thuộc nhóm dữ liệu cá nhân nhạy cảm. Ngoài thông tin này,
+  ứng dụng không thu thập dữ liệu nhạy cảm nào khác.</p>
 
-  <p>Tiến độ đọc, các từ đã lưu, chuỗi ngày học và cài đặt hiển thị chỉ được
-  lưu <strong>trên điện thoại của bạn</strong> và không được gửi đi đâu. Chúng
-  không được chuyển sang thiết bị mới và không gắn với tài khoản của bạn.</p>
+  <h2>3. Sự đồng ý của bạn</h2>
+  <p>Khi tạo tài khoản, bạn tự đánh dấu hai ô đồng ý riêng biệt: (1) cho việc xử
+  lý dữ liệu tài khoản và gói đăng ký nêu ở mục 2, và (2) cho việc lưu trữ, xử lý
+  các dữ liệu này ở ngoài Việt Nam (mục 4). Không ô nào được đánh dấu sẵn. Cả hai
+  đều cần thiết để có tài khoản, vì tài khoản chỉ dùng để giữ gói đăng ký; nếu không
+  đồng ý, bạn vẫn đọc được các bài miễn phí mà không cần tài khoản.</p>
+  <p>Bạn có thể <strong>rút lại sự đồng ý</strong> bất cứ lúc nào bằng cách xóa tài
+  khoản trong ứng dụng hoặc gửi email cho chúng tôi. Việc rút lại không ảnh hưởng
+  đến việc xử lý đã diễn ra trước đó. Sau khi rút lại, tài khoản bị xóa và gói
+  Premium không còn dùng được trên các thiết bị khác.</p>
 
-  <p>Ứng dụng không hiển thị quảng cáo và không bán dữ liệu cho bên thứ ba.</p>
+  <h2>4. Lưu trữ ở nước ngoài</h2>
+  <p>Dữ liệu được lưu trên máy chủ của Google Firebase, RevenueCat và Cloudflare,
+  chủ yếu tại Hoa Kỳ, không có máy chủ đặt tại Việt Nam. Các nhà cung cấp này
+  mã hóa dữ liệu khi truyền và khi lưu, giới hạn quyền truy cập và chỉ xử lý dữ liệu
+  theo hợp đồng với chúng tôi. Chúng tôi chỉ chuyển ra nước ngoài đúng những dữ liệu
+  nêu ở mục 2, và lập, nộp hồ sơ đánh giá tác động chuyển dữ liệu cá nhân xuyên biên
+  giới theo quy định.</p>
 
-  <h2>Cách ứng dụng nhận bài đọc và âm thanh</h2>
-  <p>Các bài đọc được tích hợp sẵn trong ứng dụng hoặc được tải trực tiếp từ
-  máy chủ lưu trữ tệp bài học — đây là việc tải tệp thông thường, không truyền
-  bất kỳ dữ liệu cá nhân nào. Âm thanh được phát bằng bộ chuyển văn bản thành
-  giọng nói của điện thoại hoặc (nếu có) bằng tệp âm thanh từ cùng máy chủ đó —
-  cũng không truyền dữ liệu cá nhân.</p>
+  <h2>5. Thời gian xử lý và lưu trữ</h2>
+  <ul>
+    <li>Dữ liệu tài khoản được xử lý từ khi bạn tạo tài khoản cho đến khi bạn xóa
+    tài khoản hoặc rút lại sự đồng ý.</li>
+    <li>Khi xóa tài khoản, email và mật khẩu bị xóa ngay lập tức.</li>
+    <li>Lịch sử giao dịch mua (không kèm email) được RevenueCat, Google và Apple giữ
+    theo thời hạn mà pháp luật về kế toán, thuế yêu cầu; bạn có thể yêu cầu chúng tôi
+    xóa phần do RevenueCat lưu.</li>
+  </ul>
 
-  <h2>Trẻ em</h2>
-  <p>Ứng dụng không hướng đến trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu
-  của trẻ em. Nếu bạn cho rằng một trẻ em đã gửi dữ liệu cá nhân cho chúng tôi,
-  hãy liên hệ (thông tin bên dưới) — chúng tôi sẽ xóa dữ liệu đó.</p>
+  <h2>6. Quyền của bạn</h2>
+  <p>Theo Luật Bảo vệ dữ liệu cá nhân, bạn có quyền: được biết về việc xử lý dữ liệu;
+  đồng ý hoặc không đồng ý, rút lại sự đồng ý; xem, chỉnh sửa hoặc yêu cầu chỉnh sửa;
+  yêu cầu cung cấp, xóa, hạn chế xử lý dữ liệu; phản đối việc xử lý; khiếu nại, tố cáo,
+  khởi kiện và yêu cầu bồi thường thiệt hại theo quy định của pháp luật; tự bảo vệ dữ
+  liệu của mình.</p>
+  <p>Hãy gửi yêu cầu đến
+  <a href="mailto:mandarinreads.support@gmail.com">mandarinreads.support@gmail.com</a>
+  từ địa chỉ email của tài khoản. Chúng tôi xác nhận đã nhận yêu cầu trong 2 ngày làm
+  việc và thực hiện trong thời hạn luật định: rút lại sự đồng ý, hạn chế hoặc phản đối
+  xử lý trong 15 ngày; xem hoặc chỉnh sửa trong 10 ngày; xóa trong 20 ngày.</p>
+  <p>Nếu bạn cho rằng quyền của mình bị vi phạm, bạn có thể khiếu nại với cơ quan
+  chuyên trách bảo vệ dữ liệu cá nhân của Việt Nam: Cục An ninh mạng và phòng, chống
+  tội phạm sử dụng công nghệ cao (A05), Bộ Công an.</p>
 
-  <h2>Cách xóa dữ liệu của bạn</h2>
-  <p>Bạn có thể xóa tài khoản ngay trong ứng dụng: màn hình “Hồ sơ” →
-  “Quản lý tài khoản” → “Xóa tài khoản” (cần xác nhận bằng mật khẩu). Thao tác
-  này xóa vĩnh viễn địa chỉ email, mật khẩu và liên kết với gói đăng ký.</p>
-  <p>Nếu bạn không thể truy cập ứng dụng, hãy xem trang
-  <a href="./delete-account.html">“Cách xóa tài khoản và dữ liệu”</a>
-  hoặc liên hệ trực tiếp với chúng tôi.</p>
-  <p><strong>Lưu ý:</strong> xóa tài khoản không hủy gói đăng ký trên Google Play —
-  bạn cần hủy riêng trong ứng dụng Google Play (Thanh toán và gói đăng ký),
-  nếu không bạn sẽ tiếp tục bị tính phí.</p>
+  <h2>7. Cách xóa tài khoản</h2>
+  <p>Trong ứng dụng: “Hồ sơ” → “Quản lý tài khoản” → “Xóa tài khoản” (xác nhận bằng mật
+  khẩu). Nếu không truy cập được ứng dụng, xem trang
+  <a href="./delete-account.html">“Cách xóa tài khoản và dữ liệu”</a>.</p>
+  <p><strong>Lưu ý:</strong> xóa tài khoản không hủy gói đăng ký. Hãy hủy riêng
+  trên Google Play (Thanh toán và gói đăng ký) hoặc trên iPhone (Cài đặt → tên của
+  bạn → Đăng ký), nếu không bạn sẽ tiếp tục bị tính phí.</p>
 
-  <h2>Thời gian lưu trữ dữ liệu</h2>
-  <p>Dữ liệu tài khoản được lưu cho đến khi bạn xóa tài khoản, hoặc không lâu
-  hơn mức cần thiết để duy trì gói đăng ký và tuân thủ các quy định pháp luật
-  hiện hành.</p>
+  <h2>8. Bảo mật và sự cố</h2>
+  <p>Mọi kết nối của ứng dụng đều được mã hóa (HTTPS). Mật khẩu không bao giờ được lưu
+  ở dạng đọc được. Chỉ nhà phát triển có quyền truy cập vào các bảng quản trị. Không có biện pháp nào an toàn tuyệt đối: rủi ro có thể xảy ra
+  là lộ địa chỉ email nếu một nhà cung cấp bị tấn công. Nếu xảy ra sự cố lộ lọt dữ liệu,
+  chúng tôi sẽ thông báo cho cơ quan có thẩm quyền trong vòng 72 giờ và cho người dùng bị
+  ảnh hưởng theo quy định.</p>
 
-  <h2>Thay đổi chính sách</h2>
-  <p>Nếu chính sách thay đổi, phiên bản mới sẽ được đăng trên chính trang này
-  kèm ngày cập nhật mới ở đầu trang.</p>
+  <h2>9. Trẻ em</h2>
+  <p>Tài khoản dành cho người từ 16 tuổi trở lên. Người dưới 16 tuổi chỉ nên tạo tài
+  khoản khi đã có sự đồng ý của cha mẹ hoặc người giám hộ. Nếu bạn biết một trẻ em đã
+  tạo tài khoản mà không có sự đồng ý đó, hãy liên hệ với chúng tôi để xóa.</p>
+
+  <h2>10. Thay đổi chính sách</h2>
+  <p>Phiên bản mới sẽ được đăng trên trang này kèm ngày cập nhật. Nếu mục đích xử lý
+  thay đổi, ứng dụng sẽ hỏi lại sự đồng ý của bạn.</p>
 
   <div class="contact">
-    <strong>Liên hệ với chúng tôi</strong><br>
-    Về các vấn đề quyền riêng tư và yêu cầu xóa dữ liệu:<br>
+    <strong>Liên hệ</strong><br>
+    Oleksandra Sokolova, nhà phát triển ứng dụng “Đọc Hoa”<br>
     <a href="mailto:mandarinreads.support@gmail.com">mandarinreads.support@gmail.com</a>
   </div>
 </div>
